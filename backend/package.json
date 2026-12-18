@@ -8,6 +8,7 @@
   "start": "node src/index.js",
   "build": "rm -rf dist && cp -R src dist"
   },
+
   "keywords": [],
   "author": "",
   "license": "ISC",
